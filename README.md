@@ -6,13 +6,13 @@ Bug: "15+ years" parsed as null, Senior Architect scored 74 APPLY.
 Fix: parse 15, score 54 skip. Tool calls 30 to 18, AI spans 32 to 20.
 
 ## Demo video
-[Watch demo-video.mp4](demo-video.mp4) (88s, H.265)
+[Watch demo-video-v2.mp4](demo-video-v2.mp4) (with voiceover, real Sentry dashboard)
 
-![Overview](screenshots/01-overview-buggy-vs-fixed.png)
-![Buggy](screenshots/02-buggy-trace-evidence.png)
-![Fixed](screenshots/03-fixed-trace-evidence.png)
+![Overview](screenshots/real-overview.png)
+![Buggy](screenshots/real-buggy-trace.png)
+![Fixed](screenshots/real-fixed-trace.png)
 
-Images rendered from local trace mirror, no secrets, no dashboard IDs.
+Real Sentry dashboard screenshots, cropped and redacted: no email, DSN, keys, or trace/span IDs.
 
 ## Run
 pip install -r requirements.txt
